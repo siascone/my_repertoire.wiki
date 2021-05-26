@@ -60,7 +60,7 @@
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
 | `user_id`         | integer   | not null, indexed, foreign key |
-| `liked_id`        | integer   | null, foreign key              |           
+| `liked_id`        | integer   | not null, foreign key              |           
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
