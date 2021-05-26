@@ -9,7 +9,7 @@ Repertoire is web application designed as a supportive community network for per
   + Users can use a demo login to try the site
   + Users can't use certain features without logging in (posting repertoire, posts and comments)
 
-### 3. Repertoire (04/06/2018, 2 days)
+### 3. Repertoire
   + Logged in users can post repertoire
   + Users can view a list of repertoire
   + Logged in users can edit existing repertoire
